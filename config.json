@@ -1,0 +1,7 @@
+{
+    "code_block_pattern": "```(bash|cfg|text|ini)([\\s\\S]*?)```",
+    "input_file": "README_FR.md",
+    "output_file": "README_EN.md",
+    "source_lang": "fr",
+    "target_lang": "en"
+}
